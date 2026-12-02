@@ -8,7 +8,7 @@ The project demonstrates embedded firmware development through hardware peripher
 
 ## Project Demo
 
-[Watch the gameplay demonstration](./Nuvoton_Game_Demo.mp4)
+[Watch the gameplay demonstration]([./Nuvoton_Game_Demo.mp4](https://github.com/Nexus0270/Nuvoton-Nu-LB-NUC140-Rhythm-Tiles-Embedded-Game/issues/1#issue-6746171439))
 
 ## Features
 
